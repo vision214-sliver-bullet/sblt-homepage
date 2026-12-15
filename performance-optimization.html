@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>성능 분석 및 최적화 | SBLT</title>
+  <meta name="description" content="JVM·GC·스레드, SQL·DB·커넥션 풀, OS·네트워크·인프라를 함께 분석하는 SBLT의 성능 튜닝 및 최적화 서비스입니다.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#101010">
+  <link rel="canonical" href="https://sblt.ai/performance-optimization.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="SBLT">
+  <meta property="og:title" content="성능 분석 및 최적화 | SBLT">
+  <meta property="og:description" content="JVM·GC·스레드, SQL·DB·커넥션 풀, OS·네트워크·인프라를 함께 분석하는 SBLT의 성능 튜닝 및 최적화 서비스입니다.">
+  <meta property="og:url" content="https://sblt.ai/performance-optimization.html">
+  <meta property="og:image" content="https://sblt.ai/assets/sblt-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SBLT — Performance Engineering · Security &amp; AI Governance">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="성능 분석 및 최적화 | SBLT">
+  <meta name="twitter:description" content="JVM·GC·스레드, SQL·DB·커넥션 풀, OS·네트워크·인프라를 함께 분석하는 SBLT의 성능 튜닝 및 최적화 서비스입니다.">
+  <meta name="twitter:image" content="https://sblt.ai/assets/sblt-social.png">
+  <link rel="icon" href="assets/sblt-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/analytics.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sblt.ai/#organization","name":"주식회사 에스비엘티","alternateName":["SBLT","에스비엘티"],"description":"에스비엘티(SBLT)는 성능테스트, 병목 분석, DB 튜닝과 아키텍처 개선을 수행합니다. 정보보호·AI 경영시스템을 구축하고 보안 위험 진단과 보안감사 대응을 지원합니다.","knowsAbout":["성능테스트 및 독립 성능검증","성능 분석 및 최적화","운영 장애 분석 및 안정화","아키텍처 진단 및 설계","모니터링 및 관측 체계 구축","DB 전환 및 데이터 이관","정보보호·AI 경영시스템 구축","보안 위험 진단 및 보안감사 지원"],"url":"https://sblt.ai/","logo":"https://sblt.ai/assets/sblt-brand.svg","email":"jaeseok@sblt.ai","telephone":"+82-10-3607-1524","address":{"@type":"PostalAddress","streetAddress":"서초대로74길 27, 강남역 한화오벨리스크 601호","addressLocality":"서초구","addressRegion":"서울","addressCountry":"KR"}},{"@type":"WebSite","@id":"https://sblt.ai/#website","name":"SBLT","alternateName":"에스비엘티","url":"https://sblt.ai/","inLanguage":"ko-KR","publisher":{"@id":"https://sblt.ai/#organization"}},{"@type":"WebPage","@id":"https://sblt.ai/performance-optimization.html#page","url":"https://sblt.ai/performance-optimization.html","name":"성능 분석 및 최적화","description":"JVM·GC·스레드, SQL·DB·커넥션 풀, OS·네트워크·인프라를 함께 분석하는 SBLT의 성능 튜닝 및 최적화 서비스입니다.","inLanguage":"ko-KR","isPartOf":{"@id":"https://sblt.ai/#website"},"mainEntity":{"@id":"https://sblt.ai/performance-optimization.html#service"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://sblt.ai/"},{"@type":"ListItem","position":2,"name":"서비스","item":"https://sblt.ai/services.html"},{"@type":"ListItem","position":3,"name":"성능 분석 및 최적화","item":"https://sblt.ai/performance-optimization.html"}]},{"@type":"Service","@id":"https://sblt.ai/performance-optimization.html#service","name":"성능 분석 및 최적화","description":"개별 설정값을 조정하는 데서 그치지 않고, 하나의 요청이 처리되는 전체 경로에서 성능 저하의 원인을 찾습니다.","serviceType":"Performance Analysis & Optimization","url":"https://sblt.ai/performance-optimization.html","provider":{"@id":"https://sblt.ai/#organization"},"areaServed":{"@type":"Country","name":"대한민국"}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="SBLT 홈"><img src="assets/sblt-brand.svg" width="145" height="36" alt="SBLT"></a><nav class="main-nav" aria-label="주요 메뉴"><a href="about.html">회사소개</a><a href="services.html" aria-current="page">서비스</a><a href="process.html">수행 방법</a><a href="experience.html">수행 경험</a><a href="technology.html">기술 역량</a><a href="contact.html" class="nav-contact">문의</a></nav></div></header>
+<main id="main" tabindex="-1" class="wrap"><nav class="breadcrumbs" aria-label="현재 위치"><ol><li><a href="index.html">홈</a></li><li><a href="services.html">서비스</a></li><li aria-current="page">성능 분석 및 최적화</li></ol></nav>
+
+<div class="page-heading"><p class="eyebrow">PERFORMANCE ANALYSIS & OPTIMIZATION</p><h1>성능 분석 및 최적화</h1><p class="lead">개별 설정값을 조정하는 데서 그치지 않고, 하나의 요청이 처리되는 전체 경로에서 성능 저하의 원인을 찾습니다.</p></div>
+<div class="service-layout"><div class="service-content"><section class="article-section"><h2>이런 상황에 필요합니다</h2><ul><li>응답시간이 길어지거나 트래픽 증가에 비해 처리량이 늘지 않을 때</li><li>CPU·메모리 등 자원 사용량은 높은데 서비스 처리 효율이 낮을 때</li><li>서버 증설에 앞서 현재 시스템의 구조와 자원 활용을 점검하고 싶을 때</li></ul></section><section class="article-section"><h2>주요 수행 내용</h2><ul><li>애플리케이션 실행 경로와 JVM·GC·스레드·힙을 분석합니다.</li><li>SQL 실행, 데이터베이스 대기와 커넥션 풀 사용을 점검합니다.</li><li>OS·네트워크·인프라의 자원 사용과 계층 간 의존성을 분석합니다.</li><li>이기종 DB 구성, NoSQL, 분산 MSA 아키텍처에서도 성능 및 확장성(Scalability) 검증, 병목 구간 분석, 시스템 최적화 및 튜닝을 수행하여 안정적이고 확장 가능한 데이터 처리 아키텍처를 확보합니다.</li><li>개선 우선순위를 정하고 적용 전후 처리량·응답시간·자원 사용량을 비교합니다.</li></ul></section>
+
+
+<section class="article-section"><h2>수행 결과를 명확하게 남깁니다</h2><p>프로젝트 목표와 운영 환경에 따라 수행 범위와 산출물을 협의합니다.</p><div class="deliverables"><h3>주요 산출물</h3><ul><li>트랜잭션 및 병목 분석 결과</li><li>개선안·적용 이력·전후 비교 자료</li><li>후속 개선 과제</li></ul></div></section>
+<section class="article-section"><h2>관련 기술과 분석 영역</h2><p class="muted">Java · Spring · JVM · SQL · Database · Linux · Network</p><div class="related-links"><a href="technology.html">전체 기술 역량</a><a href="process.html">수행 방법</a></div></section><section class="article-section"><h2>함께 살펴볼 서비스</h2><div class="related-links"><a href="performance-testing.html">성능테스트 및 독립 성능검증</a><a href="troubleshooting.html">운영 장애 분석 및 안정화</a></div></section></div><aside class="sidebar" aria-label="서비스 안내"><h2>서비스</h2><nav aria-label="서비스별 상세 페이지"><a href="performance-testing.html">성능테스트 및 독립 성능검증</a><a href="performance-optimization.html" aria-current="page">성능 분석 및 최적화</a><a href="troubleshooting.html">운영 장애 분석 및 안정화</a><a href="architecture.html">아키텍처 진단 및 설계</a><a href="observability.html">모니터링 및 관측 체계 구축</a><a href="data-migration.html">DB 전환 및 데이터 이관</a><a href="security-ai.html">정보보호·AI 경영시스템 구축</a><a href="security-audit.html">보안 위험 진단 및 보안감사 지원</a></nav><div class="sidebar-contact"><strong>프로젝트를 상담해 보세요.</strong><p>필요한 지원과 희망 일정을 알려주세요.</p><a href="contact.html" class="text-link">문의 방법 확인</a></div></aside></div><aside id="contact" class="cta" aria-label="프로젝트 상담"><div><h2>프로젝트를 준비하고 계신가요?</h2><p>현재 상황과 목표를 알려주시면 필요한 작업과 일정을 함께 정합니다.</p></div><a href="contact.html" class="button">프로젝트 문의</a></aside>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a href="index.html" aria-label="SBLT 홈"><img src="assets/sblt-brand.svg" width="118" height="29" alt="SBLT" loading="lazy"></a><p>THE ONLY SOLUTION</p></div><div><strong>주식회사 에스비엘티</strong><address>서울 서초구 서초대로74길 27<br>강남역 한화오벨리스크 601호</address></div><div><strong>프로젝트 문의</strong><p><a href="mailto:jaeseok@sblt.ai">jaeseok@sblt.ai</a><br><a href="tel:+821036071524">010-3607-1524</a></p></div></div><div class="footer-bottom"><p>© 2026 SBLT Inc. All rights reserved.</p><p><a href="technology.html#performance-capabilities">성능 엔지니어링</a> · <a href="security-ai.html">정보보호·AI 경영시스템</a> · <a href="security-audit.html">보안감사 지원</a></p></div></div></footer>
+</body>
+</html>

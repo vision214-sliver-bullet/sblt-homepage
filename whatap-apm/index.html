@@ -1,48 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WhaTap APM 구축 및 Application Performance Monitoring | SBLT</title>
   <meta name="description" content="WhaTap APM 구축부터 Java, JVM, Kubernetes, Transaction, SQL, GC, Heap, CPU, Memory 분석까지 연결하는 SBLT Application Performance Monitoring 서비스입니다.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#101010">
   <link rel="canonical" href="https://sblt.ai/whatap-apm/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="WhaTap APM 구축 및 Application Performance Monitoring">
-  <meta property="og:description" content="와탭 데이터를 실제 운영 개선으로 연결하는 APM 구축 및 성능 분석 서비스입니다.">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="SBLT">
+  <meta property="og:title" content="WhaTap APM 구축 및 Application Performance Monitoring | SBLT">
+  <meta property="og:description" content="WhaTap APM 구축부터 Java, JVM, Kubernetes, Transaction, SQL, GC, Heap, CPU, Memory 분석까지 연결하는 SBLT Application Performance Monitoring 서비스입니다.">
   <meta property="og:url" content="https://sblt.ai/whatap-apm/">
-  <meta property="og:image" content="https://sblt.ai/assets/og-sblt.jpg">
-  <link rel="icon" href="/assets/sblt-mark.png">
-  <link rel="stylesheet" href="/assets/seo-landing.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MEBW760W96"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-MEBW760W96');</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"SBLT WhaTap APM 구축","serviceType":"Application Performance Monitoring","provider":{"@type":"Organization","name":"SBLT","url":"https://sblt.ai/"},"areaServed":"KR","url":"https://sblt.ai/whatap-apm/","description":"WhaTap APM 구축과 Java, JVM, Kubernetes, Transaction 및 시스템 자원 분석 서비스"}</script>
+  <meta property="og:image" content="https://sblt.ai/assets/sblt-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SBLT — Performance Engineering · Security &amp; AI Governance">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WhaTap APM 구축 및 Application Performance Monitoring | SBLT">
+  <meta name="twitter:description" content="WhaTap APM 구축부터 Java, JVM, Kubernetes, Transaction, SQL, GC, Heap, CPU, Memory 분석까지 연결하는 SBLT Application Performance Monitoring 서비스입니다.">
+  <meta name="twitter:image" content="https://sblt.ai/assets/sblt-social.png">
+  <link rel="icon" href="../assets/sblt-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/analytics.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sblt.ai/#organization","name":"주식회사 에스비엘티","alternateName":["SBLT","에스비엘티"],"description":"에스비엘티(SBLT)는 성능테스트, 병목 분석, DB 튜닝과 아키텍처 개선을 수행합니다. 정보보호·AI 경영시스템을 구축하고 보안 위험 진단과 보안감사 대응을 지원합니다.","knowsAbout":["성능테스트 및 독립 성능검증","성능 분석 및 최적화","운영 장애 분석 및 안정화","아키텍처 진단 및 설계","모니터링 및 관측 체계 구축","DB 전환 및 데이터 이관","정보보호·AI 경영시스템 구축","보안 위험 진단 및 보안감사 지원"],"url":"https://sblt.ai/","logo":"https://sblt.ai/assets/sblt-brand.svg","email":"jaeseok@sblt.ai","telephone":"+82-10-3607-1524","address":{"@type":"PostalAddress","streetAddress":"서초대로74길 27, 강남역 한화오벨리스크 601호","addressLocality":"서초구","addressRegion":"서울","addressCountry":"KR"}},{"@type":"WebSite","@id":"https://sblt.ai/#website","name":"SBLT","alternateName":"에스비엘티","url":"https://sblt.ai/","inLanguage":"ko-KR","publisher":{"@id":"https://sblt.ai/#organization"}},{"@type":"WebPage","@id":"https://sblt.ai/whatap-apm/#page","url":"https://sblt.ai/whatap-apm/","name":"WhaTap APM 구축 및 Application Performance Monitoring","description":"WhaTap APM 구축부터 Java, JVM, Kubernetes, Transaction, SQL, GC, Heap, CPU, Memory 분석까지 연결하는 SBLT Application Performance Monitoring 서비스입니다.","inLanguage":"ko-KR","isPartOf":{"@id":"https://sblt.ai/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://sblt.ai/"},{"@type":"ListItem","position":2,"name":"모니터링 및 관측 체계 구축","item":"https://sblt.ai/observability.html"},{"@type":"ListItem","position":3,"name":"WhaTap APM 구축 및 Application Performance Monitoring","item":"https://sblt.ai/whatap-apm/"}]}]}</script>
 </head>
 <body>
-  <header class="site-header"><div class="shell header-inner"><a class="brand" href="/" aria-label="SBLT 홈페이지"><img src="/assets/sblt-logo.png" alt="SBLT" width="1080" height="288"></a><a class="header-link" href="/#contact">프로젝트 문의 →</a></div></header>
-  <main>
-    <section class="hero"><div class="shell hero-inner"><p class="eyebrow">Observability · APM</p><h1>WhaTap APM 구축 및 Application Performance Monitoring</h1><p class="hero-lead">WhaTap을 설치하는 데서 멈추지 않고 Transaction과 시스템 지표의 관계를 설계해 장애와 성능 저하를 빠르게 해석할 수 있는 관측 환경을 구축합니다.</p><div class="hero-tags"><span>WhaTap APM</span><span>Java Monitoring</span><span>JVM</span><span>Kubernetes</span><span>SQL</span><span>GC · Heap</span></div></div></section>
-    <section class="content"><div class="shell article-grid"><article class="article-body">
-      <h2>와탭 데이터를 운영 가능한 정보로 바꿉니다</h2>
-      <p><strong>WhaTap</strong>과 <strong>WhaTap APM</strong>은 Application의 Transaction 흐름과 성능 상태를 빠르게 파악할 수 있는 관측 도구입니다. 그러나 에이전트를 설치하고 Dashboard를 여는 것만으로는 서비스의 병목과 장애 원인이 자동으로 설명되지 않습니다. 업무 중요도와 시스템 구조를 반영한 <strong>APM 구축</strong> 기준이 필요합니다.</p>
-      <p>SBLT는 핵심 서비스, 호출 관계, 정상 응답시간, 오류 기준을 먼저 정의합니다. 이후 <strong>Transaction Monitoring</strong>을 중심으로 Application, Database, Kubernetes와 Infrastructure 지표를 연결해 운영자가 증상에서 원인 후보까지 빠르게 좁힐 수 있도록 구성합니다.</p>
-      <h2>Java Monitoring과 JVM 분석을 연결합니다</h2>
-      <p><strong>Java Monitoring</strong>에서는 단순 CPU 사용률보다 JVM 내부에서 어떤 일이 발생하는지 함께 확인해야 합니다. Transaction 응답시간 변화와 <strong>GC</strong>, <strong>Heap</strong>, Thread, Class Loading, Connection Pool을 같은 시간대에 비교하면 지연의 원인이 Application Code인지, 자원 부족인지, 외부 의존성인지 구분하기 쉬워집니다.</p>
-      <ul class="check-list">
-        <li><strong>Transaction Monitoring:</strong> 서비스 호출 흐름, 응답시간, 오류와 외부 호출을 추적합니다.</li>
-        <li><strong>SQL 분석:</strong> Slow SQL과 호출 빈도, 실행시간을 Transaction 문맥에서 확인합니다.</li>
-        <li><strong>JVM 관측:</strong> GC Pause, Heap 사용량, Thread 상태와 Application 지연을 연계합니다.</li>
-        <li><strong>자원 분석:</strong> CPU와 Memory 변화가 사용자 응답시간에 미치는 영향을 해석합니다.</li>
-      </ul>
-      <h2>Kubernetes 환경의 APM 구축</h2>
-      <p><strong>Kubernetes</strong> 환경에서는 Pod의 생성과 종료, Auto Scaling, Node 이동으로 관측 대상이 계속 변합니다. Application Transaction과 Pod, Container, Node 지표를 함께 볼 수 있어야 일시적인 지연이나 반복되는 성능 저하를 놓치지 않습니다.</p>
-      <p>SBLT는 Namespace와 서비스 분류, 태그 기준, 알림 임계치와 Dashboard 구성을 운영 방식에 맞게 정리합니다. CPU 또는 Memory 알림만 늘리는 것이 아니라 사용자 영향도가 큰 Transaction, 오류율, Latency를 중심으로 우선순위를 설계합니다.</p>
-      <h2>모니터링에서 성능 개선까지</h2>
-      <p>좋은 <strong>Application Performance Monitoring</strong>은 문제를 보여주는 데서 끝나지 않습니다. WhaTap과 와탭 APM에서 발견된 지표를 Heap Dump, Thread Dump, GC Log, SQL 실행계획과 연결해 Root Cause를 검증하고 개선 전후 효과를 측정해야 합니다.</p>
-      <p>SBLT는 운영 환경의 관측 기준 수립, APM 구축, Dashboard 및 Alert 설계, 성능 분석과 튜닝을 하나의 Performance Engineering 과정으로 연결합니다. 이를 통해 담당자가 장애 상황에서 무엇을 먼저 확인할지 명확한 기준을 갖도록 지원합니다.</p>
-      <div class="bottom-cta"><h2>모니터링을 문제 해결 체계로 전환하세요</h2><p>WhaTap APM과 시스템 전 구간의 데이터를 연결해 서비스 성능을 이해합니다.</p><a class="cta" href="https://sblt.ai/#whatap-apm">SBLT 홈페이지에서 APM 서비스 보기 →</a></div>
-    </article><aside class="side-card"><small>SBLT SERVICE</small><h2>WhaTap APM 서비스 자세히 보기</h2><p>홈페이지의 Monitoring &amp; Observability 역량과 기술 범위를 확인하세요.</p><a class="cta" href="https://sblt.ai/#whatap-apm">홈 방문하기 →</a></aside></div></section>
-  </main>
-  <footer class="site-footer"><div class="shell footer-inner"><span>SBLT Inc. · Performance Engineering Company</span><span>© 2026 SBLT Inc.</span></div></footer>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../index.html" aria-label="SBLT 홈"><img src="../assets/sblt-brand.svg" width="145" height="36" alt="SBLT"></a><nav class="main-nav" aria-label="주요 메뉴"><a href="../about.html">회사소개</a><a href="../services.html" aria-current="page">서비스</a><a href="../process.html">수행 방법</a><a href="../experience.html">수행 경험</a><a href="../technology.html">기술 역량</a><a href="../contact.html" class="nav-contact">문의</a></nav></div></header>
+<main id="main" tabindex="-1" class="wrap"><nav class="breadcrumbs" aria-label="현재 위치"><ol><li><a href="../index.html">홈</a></li><li><a href="../observability.html">모니터링 및 관측 체계 구축</a></li><li aria-current="page">WhaTap APM 구축 및 Application Performance Monitoring</li></ol></nav>
+
+<div class="page-heading"><p class="eyebrow">Observability · APM</p><h1>WhaTap APM 구축 및 Application Performance Monitoring</h1><p class="lead">WhaTap을 설치하는 데서 멈추지 않고 Transaction과 시스템 지표의 관계를 설계해 장애와 성능 저하를 빠르게 해석할 수 있는 관측 환경을 구축합니다.</p></div>
+<div class="service-layout"><article class="service-content"><section class="article-section"><h2>와탭 데이터를 운영 가능한 정보로 바꿉니다</h2>
+<p><strong>WhaTap</strong>과 <strong>WhaTap APM</strong>은 Application의 Transaction 흐름과 성능 상태를 빠르게 파악할 수 있는 관측 도구입니다. 그러나 에이전트를 설치하고 Dashboard를 여는 것만으로는 서비스의 병목과 장애 원인이 자동으로 설명되지 않습니다. 업무 중요도와 시스템 구조를 반영한 <strong>APM 구축</strong> 기준이 필요합니다.</p>
+<p>SBLT는 핵심 서비스, 호출 관계, 정상 응답시간, 오류 기준을 먼저 정의합니다. 이후 <strong>Transaction Monitoring</strong>을 중심으로 Application, Database, Kubernetes와 Infrastructure 지표를 연결해 운영자가 증상에서 원인 후보까지 빠르게 좁힐 수 있도록 구성합니다.</p></section>
+<section class="article-section"><h2>Java Monitoring과 JVM 분석을 연결합니다</h2>
+<p><strong>Java Monitoring</strong>에서는 단순 CPU 사용률보다 JVM 내부에서 어떤 일이 발생하는지 함께 확인해야 합니다. Transaction 응답시간 변화와 <strong>GC</strong>, <strong>Heap</strong>, Thread, Class Loading, Connection Pool을 같은 시간대에 비교하면 지연의 원인이 Application Code인지, 자원 부족인지, 외부 의존성인지 구분하기 쉬워집니다.</p>
+<ul>
+<li><strong>Transaction Monitoring:</strong> 서비스 호출 흐름, 응답시간, 오류와 외부 호출을 추적합니다.</li>
+<li><strong>SQL 분석:</strong> Slow SQL과 호출 빈도, 실행시간을 Transaction 문맥에서 확인합니다.</li>
+<li><strong>JVM 관측:</strong> GC Pause, Heap 사용량, Thread 상태와 Application 지연을 연계합니다.</li>
+<li><strong>자원 분석:</strong> CPU와 Memory 변화가 사용자 응답시간에 미치는 영향을 해석합니다.</li>
+</ul></section>
+<section class="article-section"><h2>Kubernetes 환경의 APM 구축</h2>
+<p><strong>Kubernetes</strong> 환경에서는 Pod의 생성과 종료, Auto Scaling, Node 이동으로 관측 대상이 계속 변합니다. Application Transaction과 Pod, Container, Node 지표를 함께 볼 수 있어야 일시적인 지연이나 반복되는 성능 저하를 놓치지 않습니다.</p>
+<p>SBLT는 Namespace와 서비스 분류, 태그 기준, 알림 임계치와 Dashboard 구성을 운영 방식에 맞게 정리합니다. CPU 또는 Memory 알림만 늘리는 것이 아니라 사용자 영향도가 큰 Transaction, 오류율, Latency를 중심으로 우선순위를 설계합니다.</p></section>
+<section class="article-section"><h2>모니터링에서 성능 개선까지</h2>
+<p>좋은 <strong>Application Performance Monitoring</strong>은 문제를 보여주는 데서 끝나지 않습니다. WhaTap과 와탭 APM에서 발견된 지표를 Heap Dump, Thread Dump, GC Log, SQL 실행계획과 연결해 Root Cause를 검증하고 개선 전후 효과를 측정해야 합니다.</p>
+<p>SBLT는 운영 환경의 관측 기준 수립, APM 구축, Dashboard 및 Alert 설계, 성능 분석과 튜닝을 하나의 Performance Engineering 과정으로 연결합니다. 이를 통해 담당자가 장애 상황에서 무엇을 먼저 확인할지 명확한 기준을 갖도록 지원합니다.</p></section></article>
+<aside class="sidebar" aria-label="관련 서비스"><h2>관련 서비스</h2><a href="../observability.html" class="text-link">모니터링 및 관측 체계 구축</a><p>지표·로그·트레이스를 연결해 서비스 상태를 이해하고 대응 기준을 마련합니다.</p><a href="../contact.html" class="text-link">프로젝트 문의</a></aside></div><aside id="contact" class="cta" aria-label="프로젝트 상담"><div><h2>프로젝트를 준비하고 계신가요?</h2><p>현재 상황과 목표를 알려주시면 필요한 작업과 일정을 함께 정합니다.</p></div><a href="../contact.html" class="button">프로젝트 문의</a></aside>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a href="../index.html" aria-label="SBLT 홈"><img src="../assets/sblt-brand.svg" width="118" height="29" alt="SBLT" loading="lazy"></a><p>THE ONLY SOLUTION</p></div><div><strong>주식회사 에스비엘티</strong><address>서울 서초구 서초대로74길 27<br>강남역 한화오벨리스크 601호</address></div><div><strong>프로젝트 문의</strong><p><a href="mailto:jaeseok@sblt.ai">jaeseok@sblt.ai</a><br><a href="tel:+821036071524">010-3607-1524</a></p></div></div><div class="footer-bottom"><p>© 2026 SBLT Inc. All rights reserved.</p><p><a href="../technology.html#performance-capabilities">성능 엔지니어링</a> · <a href="../security-ai.html">정보보호·AI 경영시스템</a> · <a href="../security-audit.html">보안감사 지원</a></p></div></div></footer>
 </body>
 </html>
